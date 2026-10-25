@@ -85,7 +85,8 @@ export default [
       // style choices
       "no-constant-condition": ["error", {checkLoops: false}],
       "no-lonely-if": "off",
-      "radix": ["error", "as-needed"],
+      "radix": "off",
+      "no-useless-assignment": "off",
 
       // naming style
       "camelcase": "off", // mostly only so we can import `child_process`
@@ -238,6 +239,7 @@ export default [
       "@typescript-eslint/no-non-null-asserted-optional-chain": "error",
       "@typescript-eslint/return-await": ["error", "in-try-catch"],
       "no-dupe-class-members": "off",
+      "no-useless-assignment": "off",
       "no-unused-expressions": ["error", {allowTernary: true}], // ternary is used to convert callbacks to Promises
 
       // naming style
